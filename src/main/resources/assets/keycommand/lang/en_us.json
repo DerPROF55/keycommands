@@ -1,0 +1,14 @@
+{
+  "key.category.keycommand.main": "Key Command",
+  "key.keycommand.slot1": "Command slot 1",
+  "key.keycommand.slot2": "Command slot 2",
+  "key.keycommand.slot3": "Command slot 3",
+  "key.keycommand.slot4": "Command slot 4",
+  "key.keycommand.slot5": "Command slot 5",
+  "key.keycommand.editor": "Open command editor",
+  "screen.keycommand.title": "Key Command",
+  "screen.keycommand.hint": "Several commands: separate with ;",
+  "screen.keycommand.keys": "Set keys...",
+  "screen.keycommand.save": "Save",
+  "screen.keycommand.cancel": "Cancel"
+}

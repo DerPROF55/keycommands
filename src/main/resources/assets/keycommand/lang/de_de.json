@@ -1,0 +1,14 @@
+{
+  "key.category.keycommand.main": "Key Command",
+  "key.keycommand.slot1": "Befehl-Slot 1",
+  "key.keycommand.slot2": "Befehl-Slot 2",
+  "key.keycommand.slot3": "Befehl-Slot 3",
+  "key.keycommand.slot4": "Befehl-Slot 4",
+  "key.keycommand.slot5": "Befehl-Slot 5",
+  "key.keycommand.editor": "Befehls-Editor öffnen",
+  "screen.keycommand.title": "Key Command",
+  "screen.keycommand.hint": "Mehrere Befehle mit ; trennen",
+  "screen.keycommand.keys": "Tasten festlegen...",
+  "screen.keycommand.save": "Speichern",
+  "screen.keycommand.cancel": "Abbrechen"
+}
